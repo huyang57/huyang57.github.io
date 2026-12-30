@@ -37,6 +37,8 @@ MathJax = {
   p {font-size: 18px;}
   ul {font-size: 18px;}
   li{margin: 10px 0;}
+  ul.spar-details {list-style-type: disc; padding-left: 24px;}
+  ul.spar-details > li::marker {font-size: 0.7em;}
 </style>
   
 
@@ -116,7 +118,7 @@ MathJax = {
                 <li class="paper">
                     <b>SPAR — Bayesian Research Protocols for AI Agents</b><br>
                     <i>Fall 2026 – Present · Mentor: Aydin Mohseni (Carnegie Mellon University)</i>
-                    <ul style="font-size: 16px; margin-top: 10px; text-align:justify;">
+                    <ul class="spar-details" style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         <li>Research taste is about judgment. This project investigates how effectively LLMs can judge prospective research strategies and how judgments from multiple models can be aggregated to improve predictive accuracy. We further explore Bayesian resource allocation for automated research.</li>
                         <li>Designed and implemented an experimental sandbox, including dataset selection, an automated evaluation harness, proof execution, and verification.</li>
                         <li>Applied statistical inference and measurement-error correction to obtain reliable estimates of LLM judgment quality, quantify experimental uncertainty, and study the error correlation between LLM judges of different model types and thinking efforts.</li>
