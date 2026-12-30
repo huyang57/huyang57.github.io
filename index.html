@@ -39,6 +39,13 @@ MathJax = {
   li{margin: 10px 0;}
   ul.spar-details {list-style-type: disc; padding-left: 24px;}
   ul.spar-details > li::marker {font-size: 0.7em;}
+  .project-heading {display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; align-items: baseline;}
+  .project-date {font-size: 0.88em; text-align: right; white-space: nowrap;}
+  .project-meta {font-size: 0.88em; margin-top: 2px;}
+  @media (max-width: 767px) {
+    .project-heading {grid-template-columns: minmax(0, 1fr);}
+    .project-date {white-space: normal;}
+  }
 </style>
   
 
@@ -119,8 +126,11 @@ MathJax = {
                 <h2 id="projects">Projects</h2>
                 <ul>
                 <li class="paper">
-                    <b>SPAR — Bayesian Research Protocols for AI Agents</b><br>
-                    <i>Fall 2026 – Present · Mentor: Aydin Mohseni (Carnegie Mellon University)</i>
+                    <div class="project-heading">
+                        <b>SPAR — Bayesian Research Protocols for AI Agents</b>
+                        <i class="project-date">Fall 2026 – Present</i>
+                    </div>
+                    <div class="project-meta"><i>Mentor: Aydin Mohseni (Carnegie Mellon University)</i></div>
                     <ul class="spar-details" style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         <li>Research taste is about judgment. This project investigates how effectively LLMs can judge prospective research strategies and how judgments from multiple models can be aggregated to improve predictive accuracy. We further explore Bayesian resource allocation for automated research.</li>
                         <li>Designed and implemented an experimental sandbox, including dataset selection, an automated evaluation harness, proof execution, and verification.</li>
@@ -129,30 +139,39 @@ MathJax = {
                     </ul>
                 </li>
                 <li class="paper">
-                    <b>Iliad Intensive</b><br>
-                    <i>October 2026 · San Francisco</i>
+                    <div class="project-heading">
+                        <b>Iliad Intensive</b>
+                        <i class="project-date">October 2026</i>
+                    </div>
+                    <div class="project-meta"><i>San Francisco</i></div>
                     <p style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         I participated in an AI safety intensive, studying language-model steganography, backdoors, and watermarking, as well as mechanistic interpretability.
                     </p>
                 </li>
 
                 <li class="paper">
-                    <b>Higher Sheaf Theory and the Six-Functor Formalism</b><br>
-                    <i>Oct 2024 – Jul 2025</i>
+                    <div class="project-heading">
+                        <b>Higher Sheaf Theory and the Six-Functor Formalism</b>
+                        <i class="project-date">Oct 2024 – Jul 2025</i>
+                    </div>
                     <p style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         I worked on an ($\infty$,2) six-functor formalism and higher sheaf theory with <a href="https://quocho.com/" class="text-info">Quoc Ho</a>, <a href="https://www.walkerstern.com/" class="text-info">Walker H. Stern</a>, and <a href="https://jonte-goedicke.com/" class="text-info">Jonte Gödicke</a>. See my <a href="PDD.pdf" class="text-info">master's thesis</a> and <a href="Defense (4).pdf" class="text-info">slides</a>.
                     </p>
                 </li>
                 <li class="paper">
-                    <b>AI for Mathematics with Lean 4</b><br>
-                    <i>Started Jan 2024</i>
+                    <div class="project-heading">
+                        <b>AI for Mathematics with Lean 4</b>
+                        <i class="project-date">Started Jan 2024</i>
+                    </div>
                     <p style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         I participated in the <a href="https://bicmr-ai4math.github.io/" class="text-info">BICMR AI for Math Program</a>, working with a team on formalizing the classification of low-dimensional Lie algebras in Lean. See the <a href="https://github.com/bicmr-ai4math/Group7-1D-2D" class="text-info">repository</a>.
                     </p>
                 </li>
                 <li class="paper">
-                    <b>HKUST Summer Research Program</b><br>
-                    <i>Jul 2023</i>
+                    <div class="project-heading">
+                        <b>HKUST Summer Research Program</b>
+                        <i class="project-date">Jul 2023</i>
+                    </div>
                     <p style="font-size: 16px; margin-top: 10px; text-align:justify;">
                         I participated in the <a href="https://science.hkust.edu.hk/events/2023-summer-research-program" class="text-info">HKUST Summer Research Program</a>, focusing on categorification and algebraic geometry.
                     </p>
